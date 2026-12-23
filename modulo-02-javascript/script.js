@@ -11,7 +11,15 @@ let profissao = "Desenvolvedor de Sistemas Web"
 
 console.log("Nome: "+ nome + " tenho " + idade + " anos de idade e sou " + profissao)
 
-console.log(typeof nome);
-console.log(typeof idade);
-console.log(typeof "40");
-console.log(typeof 40);
+console.log(idade + 10);
+console.log("40" + 10);
+console.log(idade * 2);
+console.log(idade / 2);
+console.log(idade % 5);
+
+console.log(`Nome: ${nome}, tenho ${idade} anos e sou ${profissao}`);
+
+let preco = 25;
+let quantidade = 4;
+let total = preco * quantidade;
+console.log(`Total: R$ ${total}`);
